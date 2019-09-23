@@ -16,11 +16,6 @@ The DbShare system is a web server for sharing tabular data sets.
 * A table can be download or accessed as CSV or JSON.
 * Scripts on other web sites can use the DbShare system as the source of data.
 
-# API features
-
-* A user can create an API key to be used as authentication for scripts interacting with DbShare.
-* All operations allowed by the web browser interface can also be done via API calls (some operations have not yet been implemented).
-
 # Visualization features
 
 * A visualization of the data in table or view columns can be created using Vega or Vega-Lite specifications.
