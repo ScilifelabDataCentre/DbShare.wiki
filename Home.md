@@ -1,1 +1,1 @@
-Welcome to the DbShare wiki!
+_Deprecated_
